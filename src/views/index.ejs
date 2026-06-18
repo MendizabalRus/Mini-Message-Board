@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mini Message Board</title>
+    </head>
+    <body>
+        <h1><%= title %></h1>
+        <% messages.forEach(function(message) { %>
+            <div>
+                <p><strong>User: </strong><%= message.user %></p>
+                <p><strong>Message: </strong><%= message.text %></p>
+                <p><strong>Date: </strong><%= message.added.toDateString() %></p>
+            </div>
+            <hr>
+        <% }) %>
+        <a href="/new">New Message</a>
+    </body>
+</html>
